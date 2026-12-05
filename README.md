@@ -9,7 +9,8 @@ DockerHub image: <https://hub.docker.com/r/magnaz/openvpn> ![](https://img.shiel
 
 ## Available tags:
 #### 2.7
-- **v2.7.7**, **2.7.7**, **latest** ![](https://img.shields.io/docker/image-size/magnaz/openvpn/v2.7.7)
+- **v2.7.10**, **2.7.10**, **latest** ![](https://img.shields.io/docker/image-size/magnaz/openvpn/v2.7.10)
+- **v2.7.7**, **2.7.7** ![](https://img.shields.io/docker/image-size/magnaz/openvpn/v2.7.7)
 - **v2.7.5**, **2.7.5** ![](https://img.shields.io/docker/image-size/magnaz/openvpn/v2.7.5)
 #### 2.6
 - **v2.6.20**, **2.6.20** ![](https://img.shields.io/docker/image-size/magnaz/openvpn/v2.6.20)
